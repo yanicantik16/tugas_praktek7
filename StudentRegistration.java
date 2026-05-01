@@ -3,7 +3,7 @@ public class StudentRegistration {
         // Validasi Nama
         if (nama.isEmpty()) {
             // Memberikan pesan error jika nama kosong
-            throw new InvalidNameException("Nama tidak boleh kosong!");
+           throw new InvalidNameException("Nama tidak boleh kosong!");
         }
 
         // Validasi Umur
